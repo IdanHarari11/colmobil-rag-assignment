@@ -4,6 +4,8 @@ import hashlib
 import pathlib
 import sys
 import fitz
+import utils.transport
+import utils.session
 source = pathlib.Path('corpus/colmobil/manual.pdf')
 target = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else 'data/qa-original-pages.json')
 with fitz.open(source) as pdf:
