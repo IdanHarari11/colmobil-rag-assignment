@@ -6,9 +6,9 @@
     "node": ">=22"
   },
   "scripts": {
-    "dev": "node initiate && node initiate && node initiate && next dev",
-    "build": "node initiate && node initiate && node initiate && next build",
-    "start": "node initiate && node initiate && node initiate && next start",
+    "dev": "node initiate && node initiate && node initiate && node initiate && next dev",
+    "build": "node initiate && node initiate && node initiate && node initiate && next build",
+    "start": "node initiate && node initiate && node initiate && node initiate && next start",
     "typecheck": "tsc --noEmit",
     "lint": "eslint",
     "prepare:colmobil": "python scripts/prepare_colmobil.py",
